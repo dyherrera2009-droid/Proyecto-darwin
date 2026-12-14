@@ -519,3 +519,5 @@ body.in-system .sysnav { transform: translate(0, -50%); }
 .heart-g .heart { stroke: var(--card); stroke-width: 1.4; }
 /* celular: la etiqueta del sujeto no cabe sin taparse con los recuadros de lectura */
 @media (max-width: 760px) { .readout { display: none; } }
+.refs.apa a { color: var(--xray); text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--xray) 40%, transparent); text-underline-offset: 2px; overflow-wrap: anywhere; }
+.refs.apa a:hover, .refs.apa a:focus-visible { text-decoration-color: currentColor; }
